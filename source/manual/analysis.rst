@@ -3770,7 +3770,7 @@ Step7：检查计算结果无误后，点击“保存”按钮，将会把计算
 
 	自定义图标-压缩包选择
 
-.. figure:: analysis/custom_icon_3.png
+.. figure:: analysis/AIRLab-ZIP-zh.png
 	:align: center
 	:width: 4in
 
