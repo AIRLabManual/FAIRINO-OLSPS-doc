@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).parent / "_ext"))
 project = '法奥AIRLAB软件用户手册'
 copyright = '2024-2026, 法奥（苏州）机器人技术股份有限公司'
 author = '法奥（苏州）机器人技术股份有限公司'
-release = '2.2.0'
+release = '3.1.0'
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration

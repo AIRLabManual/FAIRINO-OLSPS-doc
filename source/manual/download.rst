@@ -1,5 +1,5 @@
 AIRLab软件下载
 ========================================
 
-   :download:`FAIRINO-AIRLabSoftware-V3.0.0-20261130 <https://console.zbox.filez.com/l/fuGqY1>`
+   :download:`FAIRINO-AIRLabSoftware-V3.1.0-20261230 <https://console.zbox.filez.com/l/fuGqY1>`
  
