@@ -1596,7 +1596,7 @@ Step2：点击“设备调试”中的“多传感器标定”按钮，进入“
 	
 .. figure:: analysis/radar_calib.png
 	:align: center
-	:width: 3.5in
+	:width: 6in
 
 	激光雷达标定
 
@@ -2028,7 +2028,7 @@ AIRLab在菜单栏“焊接(W)”中的“位姿计算策略设置”项，提�
 
 .. figure:: analysis/collision_1.png
 	:align: center
-	:width: 5in
+	:width: 6in
 
 	碰撞检测和避障规划配置
 
@@ -2046,7 +2046,7 @@ AIRLab在菜单栏“焊接(W)”中的“位姿计算策略设置”项，提�
 
 .. figure:: analysis/collision_2.png
 	:align: center
-	:width: 5in
+	:width: 6in
 
 	焊枪位姿计算规则配置
 
@@ -2088,7 +2088,7 @@ AIRLab在菜单栏“焊接(W)”中的“位姿计算策略设置”项，提�
 
 .. figure:: analysis/tech4.png
 	:align: center
-	:width: 6in
+	:width: 3in
 
 	多层多道焊编辑
 
@@ -2240,7 +2240,7 @@ AIRLab在菜单栏“焊接(W)”中的“位姿计算策略设置”项，提�
 
 .. figure:: analysis/tech_weld_edit1.png
 	:align: center
-	:width: 5in
+	:width: 4in
 
 	焊缝编辑弹窗——示教焊缝
 
@@ -2250,7 +2250,7 @@ AIRLab在菜单栏“焊接(W)”中的“位姿计算策略设置”项，提�
 
 .. figure:: analysis/tech_weld_edit2.png
 	:align: center
-	:width: 5in
+	:width: 4in
 
 	修改示教点位
 
@@ -2258,7 +2258,7 @@ AIRLab在菜单栏“焊接(W)”中的“位姿计算策略设置”项，提�
 
 .. figure:: analysis/tech_weld_edit3.png
 	:align: center
-	:width: 5in
+	:width: 4in
 
 	修改示教焊缝公共配置
 
@@ -3674,19 +3674,19 @@ Step7：检查计算结果无误后，点击“保存”按钮，将会把计算
 
 .. figure:: analysis/gantry_device_state_1.png
 	:align: center
-	:width: 5in
+	:width: 3.5in
 
 	系统状态-默认模式
 
 .. figure:: analysis/gantry_device_state_2.png
 	:align: center
-	:width: 5in
+	:width: 3.5in
 
 	系统状态-主站模式
 
 .. figure:: analysis/gantry_device_state_3.png
 	:align: center
-	:width: 5in
+	:width: 3.5in
 
 	系统状态-从站模式
 
